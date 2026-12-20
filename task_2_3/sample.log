@@ -1,0 +1,11 @@
+2026-12-20T12:00:01Z INFO  /api/v1/users      200 18.4
+2026-12-20T12:00:02Z INFO  /api/v1/login      200 42.1
+2026-12-20T12:00:03Z WARN  /api/v1/users      404 11.2
+2026-12-20T12:00:04Z ERROR /api/v1/checkout   500 312.7
+2026-12-20T12:00:05Z INFO  /api/v1/products   200 25.0
+2026-12-20T12:00:06Z INFO  /api/v1/users      200 19.8
+2026-12-20T12:00:07Z ERROR /api/v1/login      401 35.5
+2026-12-20T12:00:08Z INFO  /api/v1/products   200 22.3
+2026-12-20T12:00:09Z INFO  /api/v1/users      200 16.9
+MALFORMED_LINE_HERE
+2026-12-20T12:00:10Z ERROR /api/v1/checkout   503 489.2

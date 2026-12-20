@@ -16,3 +16,5 @@ endif()
 add_executable(dynamic_array task_2_2/main.cpp)
 add_executable(legacy_inventory task_2_1/legacy_inventory.cpp)
 
+
+add_executable(log_analyzer task_2_3/log_analyzer.cpp)
