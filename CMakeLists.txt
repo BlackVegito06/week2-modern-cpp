@@ -13,4 +13,6 @@ if(ENABLE_SANITIZERS)
     add_link_options(-fsanitize=address,undefined)
 endif()
 
+add_executable(dynamic_array task_2_2/main.cpp)
 add_executable(legacy_inventory task_2_1/legacy_inventory.cpp)
+
