@@ -1,5 +1,4 @@
-#ifndef DYNAMIC_ARRAY_HPP
-#define DYNAMIC_ARRAY_HPP
+#pragma once
 
 #include <algorithm>
 #include <cstddef>
@@ -120,5 +119,3 @@ private:
     std::size_t size_;
     std::size_t capacity_;
 };
-
-#endif  // DYNAMIC_ARRAY_HPP
